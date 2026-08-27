@@ -1,4 +1,5 @@
 ---
+model: gpt-4o
 on:
   pull_request_target:
     types: [labeled]
