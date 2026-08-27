@@ -5,3 +5,4 @@ This is a local lab repository reproducing the Agentic Workflow Repo-Memory Prom
 ## Branch Structure
 - `main`: Contains `.github/workflows/sentinel.lock.yml` and project files.
 - `memory/sentinel`: Contains saved repo-memory state updated by the Sentinel workflow.
+# Clean update for PR2
